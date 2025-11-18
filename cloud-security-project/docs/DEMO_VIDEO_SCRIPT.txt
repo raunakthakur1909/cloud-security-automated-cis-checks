@@ -1,0 +1,4 @@
+Read-along script for recording the demo:
+
+'Hello, my name is <Your Name>. This demo shows an AWS Security Hub project that runs CIS checks automatically and performs automated remediation. First, I'll show the Security Hub console...'
+(Use the longer script in docs/demo_script.md)
